@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=1.8.4b">
+  <link rel="stylesheet" href="styles.css?v=1.8.4c">
 </head>
 <body>
   <header class="topbar">
@@ -26,8 +26,19 @@
         <a href="#features">Features</a>
         <a href="#verify">Checksum</a>
         <a href="#install-guide">Install Guide</a>
-        <a href="https://discord.gg/D4CuM3HxPp" target="_blank" rel="noopener noreferrer">Discord</a>
-        <a href="https://www.youtube.com/@SALMANisLIVEE" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a class="nav-social nav-youtube" href="https://www.youtube.com/@SALMANisLIVEE" target="_blank" rel="noopener noreferrer" aria-label="SALMANisLIVEE YouTube Channel">
+          <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="4" fill="#FF4258"></rect>
+            <polygon points="10,9 16,12 10,15" fill="#FFFFFF"></polygon>
+          </svg>
+          <span>YouTube</span>
+        </a>
+        <a class="nav-social nav-discord" href="https://discord.gg/D4CuM3HxPp" target="_blank" rel="noopener noreferrer" aria-label="SALMANisLIVEE Discord Server">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="#919EFF" aria-hidden="true">
+            <path d="M19.54 5.33A16.2 16.2 0 0 0 15.5 4a11.3 11.3 0 0 0-.52 1.07 15 15 0 0 0-4.96 0A11.3 11.3 0 0 0 9.5 4a16.2 16.2 0 0 0-4.04 1.33C2.9 9.18 2.2 12.93 2.55 16.63a16.4 16.4 0 0 0 4.96 2.53c.4-.55.75-1.13 1.06-1.74a10.6 10.6 0 0 1-1.67-.8c.14-.1.28-.21.41-.32a11.7 11.7 0 0 0 10.38 0c.13.11.27.22.41.32-.53.32-1.1.6-1.68.8.31.61.66 1.2 1.06 1.74a16.3 16.3 0 0 0 4.97-2.53c.41-4.3-.7-8.01-2.91-11.3ZM9.42 14.35c-.97 0-1.76-.9-1.76-2s.78-2 1.76-2c.99 0 1.77.9 1.76 2 0 1.1-.78 2-1.76 2Zm5.16 0c-.97 0-1.76-.9-1.76-2s.78-2 1.76-2c.99 0 1.77.9 1.76 2 0 1.1-.77 2-1.76 2Z"></path>
+          </svg>
+          <span>Discord</span>
+        </a>
       </nav>
     </div>
   </header>
@@ -64,12 +75,30 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              All Releases
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.19-3.37-1.19-.45-1.16-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"></path>
+              </svg>
+              <span>All Releases</span>
             </a>
           </div>
           <p class="meta-line" id="file-meta">
             GL-Suite-Plus-Setup.exe (201.4 MB) | Windows 10/11 64-bit | 100% Free
           </p>
+          <div class="social-row" aria-label="Official community channels">
+            <a class="social-chip social-youtube" href="https://www.youtube.com/@SALMANisLIVEE" target="_blank" rel="noopener noreferrer">
+              <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="4" fill="#FF4258"></rect>
+                <polygon points="10,9 16,12 10,15" fill="#FFFFFF"></polygon>
+              </svg>
+              <span>YouTube @SALMANisLIVEE</span>
+            </a>
+            <a class="social-chip social-discord" href="https://discord.gg/D4CuM3HxPp" target="_blank" rel="noopener noreferrer">
+              <svg class="inline-icon" viewBox="0 0 24 24" fill="#919EFF" aria-hidden="true">
+                <path d="M19.54 5.33A16.2 16.2 0 0 0 15.5 4a11.3 11.3 0 0 0-.52 1.07 15 15 0 0 0-4.96 0A11.3 11.3 0 0 0 9.5 4a16.2 16.2 0 0 0-4.04 1.33C2.9 9.18 2.2 12.93 2.55 16.63a16.4 16.4 0 0 0 4.96 2.53c.4-.55.75-1.13 1.06-1.74a10.6 10.6 0 0 1-1.67-.8c.14-.1.28-.21.41-.32a11.7 11.7 0 0 0 10.38 0c.13.11.27.22.41.32-.53.32-1.1.6-1.68.8.31.61.66 1.2 1.06 1.74a16.3 16.3 0 0 0 4.97-2.53c.41-4.3-.7-8.01-2.91-11.3ZM9.42 14.35c-.97 0-1.76-.9-1.76-2s.78-2 1.76-2c.99 0 1.77.9 1.76 2 0 1.1-.78 2-1.76 2Zm5.16 0c-.97 0-1.76-.9-1.76-2s.78-2 1.76-2c.99 0 1.77.9 1.76 2 0 1.1-.77 2-1.76 2Z"></path>
+              </svg>
+              <span>Join Discord Server</span>
+            </a>
+          </div>
           <div class="download-notice" id="download-notice" role="status" aria-live="polite" hidden>
             <strong>Download started.</strong> Run <code>GL-Suite-Plus-Setup.exe</code> after verifying the SHA-256 checksum below. If Windows SmartScreen appears on an unsigned community build, select <em>More info</em> then <em>Run anyway</em>.
           </div>
@@ -95,26 +124,60 @@
         </div>
         <div class="feature-grid">
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="14" rx="2"></rect>
+                <path d="M8 21h8M12 18v3"></path>
+              </svg>
+            </div>
             <h3>4K, 120 FPS &amp; iPad Layouts</h3>
             <p>Configure 720p to 4K render targets, Ultra Extreme 120 FPS limits, 25 responsive keymap layouts (16:9, 16:10, 21:9, 4:3 iPad), and PUBG Global or Flash profiles.</p>
           </article>
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 4 14 11 14 10 22 20 10 13 10 13 2"></polygon>
+              </svg>
+            </div>
             <h3>Optical Flow &amp; Frame Gen</h3>
             <p>Run lightweight D3D11 Optical Flow on any GPU, switch to NVIDIA Smooth Motion on RTX 40/50 cards, or toggle GameLoop built-in FG with live output counters.</p>
           </article>
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 3v18M12 7l6 5-6 5"></path>
+              </svg>
+            </div>
             <h3>Window-Scoped ReShade Studio</h3>
             <p>Enhance foliage clarity, HDR contrast, and CAS sharpening strictly inside the active GameLoop viewport while keeping your desktop and taskbar untouched.</p>
           </article>
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"></path>
+              </svg>
+            </div>
             <h3>NVIDIA &amp; AMD Driver Tuning</h3>
             <p>Apply GameLoop-specific texture quality, FXAA, anisotropic filtering, Application-controlled VSync, DXGI adapter routing, and clean backup restore.</p>
           </article>
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12h4l3-7 4 14 3-7h4"></path>
+              </svg>
+            </div>
             <h3>Live Overlay &amp; GPU Power</h3>
             <p>Track FPS, FG FPS, CPU/GPU usage, PawnIO sensor temperatures, GPU wattage, and RAM inside a customizable overlay with 0-90% transparency control.</p>
           </article>
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
             <h3>Engine Safety &amp; Auto-Updates</h3>
             <p>Includes an isolated local OpenGL RendererPack, firewall and virtualization backups, diagnostic ZIP export, and built-in SHA-256 verified updates.</p>
           </article>
@@ -186,10 +249,31 @@
         <span>Created by SALMANisLIVEE. Built for the GameLoop &amp; PUBG Mobile community.</span>
       </div>
       <div class="footer-links">
-        <a href="https://github.com/salmanmallah/glsuite" target="_blank" rel="noopener noreferrer">Public Repo</a>
-        <a href="https://github.com/salmanmallah/glsuite/releases" target="_blank" rel="noopener noreferrer">Releases</a>
-        <a href="https://www.youtube.com/@SALMANisLIVEE" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="https://discord.gg/D4CuM3HxPp" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://github.com/salmanmallah/glsuite" target="_blank" rel="noopener noreferrer">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.19-3.37-1.19-.45-1.16-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"></path>
+          </svg>
+          <span>Public Repo</span>
+        </a>
+        <a href="https://github.com/salmanmallah/glsuite/releases" target="_blank" rel="noopener noreferrer">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m-5-4 5 5 5-5M5 21h14"></path>
+          </svg>
+          <span>Releases</span>
+        </a>
+        <a href="https://www.youtube.com/@SALMANisLIVEE" target="_blank" rel="noopener noreferrer">
+          <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="4" fill="#FF4258"></rect>
+            <polygon points="10,9 16,12 10,15" fill="#FFFFFF"></polygon>
+          </svg>
+          <span>YouTube</span>
+        </a>
+        <a href="https://discord.gg/D4CuM3HxPp" target="_blank" rel="noopener noreferrer">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="#919EFF" aria-hidden="true">
+            <path d="M19.54 5.33A16.2 16.2 0 0 0 15.5 4a11.3 11.3 0 0 0-.52 1.07 15 15 0 0 0-4.96 0A11.3 11.3 0 0 0 9.5 4a16.2 16.2 0 0 0-4.04 1.33C2.9 9.18 2.2 12.93 2.55 16.63a16.4 16.4 0 0 0 4.96 2.53c.4-.55.75-1.13 1.06-1.74a10.6 10.6 0 0 1-1.67-.8c.14-.1.28-.21.41-.32a11.7 11.7 0 0 0 10.38 0c.13.11.27.22.41.32-.53.32-1.1.6-1.68.8.31.61.66 1.2 1.06 1.74a16.3 16.3 0 0 0 4.97-2.53c.41-4.3-.7-8.01-2.91-11.3ZM9.42 14.35c-.97 0-1.76-.9-1.76-2s.78-2 1.76-2c.99 0 1.77.9 1.76 2 0 1.1-.78 2-1.76 2Zm5.16 0c-.97 0-1.76-.9-1.76-2s.78-2 1.76-2c.99 0 1.77.9 1.76 2 0 1.1-.77 2-1.76 2Z"></path>
+          </svg>
+          <span>Discord</span>
+        </a>
       </div>
     </div>
   </footer>
@@ -199,6 +283,6 @@
     <img src="assets/app-display.png" alt="GL Suite+ Display and Graphics full screen view">
   </div>
 
-  <script src="app.js?v=1.8.4b"></script>
+  <script src="app.js?v=1.8.4c"></script>
 </body>
 </html>
