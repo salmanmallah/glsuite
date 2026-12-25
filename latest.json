@@ -1,0 +1,8 @@
+{
+  "version": "1.8.4",
+  "downloadUrl": "https://github.com/salmanmallah/glsuite/releases/download/v1.8.4/GL-Suite-Plus-Setup.exe",
+  "sha256": "1AB41D4FE516BABC7CA19C02CE894BDA2358A2B1AAFB3BB2AFE9300CB171B8B0",
+  "sizeBytes": 211188596,
+  "publishedUtc": "2026-12-25T21:31:00Z",
+  "notes": "Display & Graphics RE Audit: fixed VHD ext4 checksum seed (624) & dynamic bitmap, Configs.db aspect & 1080p sizing, ~3x faster Optical Flow + LowLatency, AMD/DXGI & App-controlled VSync, Overlay transparency & GPU Power (W), PawnIO SHA-256 verification, and unlocked Monitor quick profiles."
+}
